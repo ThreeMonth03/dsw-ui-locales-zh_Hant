@@ -1,6 +1,6 @@
 schema_version: 1
 repository: https://github.com/ds-wizard/wizard-locales.git
 ref: v5.0
-commit: 581563c8d9f6d1084e25bb5bad52a3b833efb37d
+commit: 307ef81c464ffe18ebb810356319d5a816cf4ced
 locale: zh_Hant
 version: v5.0
